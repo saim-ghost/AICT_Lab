@@ -1,5 +1,5 @@
 // Task 6: Mobile Package
-const customerName = "M. Saim";
+const customerName = "Muhammad Saim";
 const mobileNumber = "0300-1234567";
 const packageName = "Super Monthly Max";
 const monthlyCharges = 1200;

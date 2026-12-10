@@ -1,5 +1,5 @@
 // Task 5: Electricity Bill
-const consumerName = "M. Saim";
+const consumerName = "Muhammad Saim";
 const meterNumber = "MTR-98765";
 const unitsConsumed = 250;
 const ratePerUnit = 10;

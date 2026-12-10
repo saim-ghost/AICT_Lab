@@ -1,5 +1,5 @@
 # Task 5: Electricity Bill
-consumer_name = "M. Saim"
+consumer_name = "Muhammad Saim"
 meter_number = "MTR-98765"
 units_consumed = 250
 rate_per_unit = 10

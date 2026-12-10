@@ -1,5 +1,5 @@
 # Task 6: Mobile Package
-customer_name = "M. Saim"
+customer_name = "Muhammad Saim"
 mobile_number = "0300-1234567"
 package_name = "Super Monthly Max"
 monthly_charges = 1200

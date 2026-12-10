@@ -1,8 +1,8 @@
 # Task 1: Student Information System
-name = "M. Saim"
-roll_number = "241234"
+name = "Muhammad Saim"
+roll_number = "2601628"
 semester = "1st"
-department = "Creative Technologies"
+department = "BSSE"
 
 print("=== Student Information System ===")
 print("Name:", name)
